@@ -1,0 +1,501 @@
+EmployeeID,Age,Education,Department,City,PerformanceRating,YearsAtCompany,MonthlySalary,Left
+1001,27,Bachelor,Sales,Bangalore,Medium,3.9,42100.0,Yes
+1002,26,Master,Engineering,Mumbai,Medium,1.0,40800.0,Yes
+1003,52,Master,Sales,Delhi,Medium,15.2,,No
+1004,40,Bachelor,Sales,Bangalore,Medium,11.1,53900.0,No
+1005,44,Master,Sales,Pune,Medium,2.5,53600.0,Yes
+1006,44,Bachelor,Engineering,Mumbai,High,14.1,63700.0,No
+1007,49,Bachelor,Marketing,Delhi,Low,17.9,63600.0,No
+1008,23,Bachelor,Engineering,Mumbai,Low,0.5,40000.0,Yes
+1009,40,High School,,Mumbai,High,13.4,55700.0,No
+1010,27,Master,Sales,Bangalore,High,2.9,42200.0,No
+1011,37,Master,Engineering,Bangalore,Medium,4.9,57000.0,No
+1012,57,Master,Engineering,Delhi,Medium,,106600.0,No
+1013,42,Bachelor,Sales,Delhi,High,8.8,,No
+1014,24,High School,Engineering,Delhi,Medium,1.1,31800.0,Yes
+1015,42,Master,HR,Pune,Low,15.8,64300.0,No
+1016,26,Master,Support,Mumbai,Medium,2.3,50800.0,Yes
+1017,50,PhD,Sales,Mumbai,Medium,17.7,81200.0,No
+1018,58,Bachelor,Marketing,Delhi,Medium,23.8,82400.0,No
+1019,59,Master,HR,Delhi,High,7.4,56900.0,No
+1020,45,Bachelor,HR,Pune,Low,1.8,31100.0,Yes
+1021,54,Bachelor,Sales,Mumbai,High,3.4,47700.0,No
+1022,36,Bachelor,Support,Pune,Medium,5.6,43700.0,Yes
+1023,27,Master,Engineering,Mumbai,Medium,3.9,44800.0,No
+1024,41,Bachelor,Engineering,Bangalore,Medium,7.3,,No
+1025,38,Master,Engineering,Mumbai,Medium,11.9,59500.0,No
+1026,47,Bachelor,Support,Pune,Medium,6.7,49400.0,No
+1027,59,Bachelor,HR,Delhi,Medium,5.8,45000.0,No
+1028,32,PhD,Support,Mumbai,Medium,3.5,57000.0,Yes
+1029,54,Bachelor,Sales,Pune,Medium,,78400.0,No
+1030,27,Bachelor,Marketing,Delhi,High,3.9,34200.0,Yes
+1031,35,Bachelor,HR,Mumbai,Low,5.9,51400.0,Yes
+1032,51,PhD,Engineering,Bangalore,Medium,,58300.0,No
+1033,31,Bachelor,HR,Delhi,Medium,5.8,55100.0,No
+1034,47,Bachelor,,Mumbai,High,9.2,52600.0,No
+1035,39,Bachelor,Engineering,Bangalore,Medium,,41800.0,Yes
+1036,41,Bachelor,HR,Mumbai,Medium,11.7,51500.0,No
+1037,57,Bachelor,Sales,Delhi,Medium,3.9,45300.0,Yes
+1038,53,High School,Engineering,Pune,Medium,19.6,60200.0,No
+1039,53,High School,Engineering,Mumbai,High,23.7,67500.0,No
+1040,42,Bachelor,Sales,Pune,High,2.5,45700.0,No
+1041,59,Bachelor,HR,Pune,Medium,23.5,74600.0,No
+1042,59,Bachelor,Marketing,Pune,Low,2.5,38000.0,Yes
+1043,27,Master,,Mumbai,Medium,0.7,47800.0,Yes
+1044,29,Master,,Pune,Medium,1.9,53900.0,No
+1045,33,PhD,Sales,Pune,Low,8.8,67900.0,No
+1046,43,Master,HR,Delhi,Medium,1.9,48300.0,Yes
+1047,53,Bachelor,Sales,Mumbai,High,12.2,57200.0,Yes
+1048,40,Bachelor,Sales,Mumbai,Medium,,51900.0,No
+1049,59,Bachelor,Engineering,Bangalore,Medium,6.8,56200.0,No
+1050,35,Bachelor,,Mumbai,Medium,10.2,47600.0,No
+1051,57,High School,Sales,Delhi,Low,8.0,39500.0,Yes
+1052,44,Master,Support,Delhi,Medium,16.0,72500.0,No
+1053,49,Bachelor,Sales,Bangalore,Medium,12.3,60700.0,No
+1054,30,High School,HR,Mumbai,High,4.7,43500.0,No
+1055,44,Bachelor,Sales,Bangalore,Medium,13.4,59000.0,No
+1056,52,Master,HR,Mumbai,High,16.7,75300.0,No
+1057,55,Bachelor,Engineering,Mumbai,High,21.7,80900.0,No
+1058,54,Bachelor,Engineering,Delhi,Medium,,68200.0,No
+1059,58,Master,Engineering,Mumbai,Low,5.6,,Yes
+1060,26,Bachelor,HR,Delhi,Medium,0.5,33100.0,Yes
+1061,51,High School,HR,Delhi,Low,11.3,46200.0,Yes
+1062,39,Bachelor,Marketing,Mumbai,Medium,2.2,40300.0,Yes
+1063,48,Bachelor,Engineering,Bangalore,Low,12.8,54800.0,Yes
+1064,32,Master,Sales,Pune,Medium,7.6,68200.0,No
+1065,22,Bachelor,Engineering,Bangalore,Medium,0.0,30600.0,Yes
+1066,25,Master,Engineering,Mumbai,Medium,0.5,43600.0,Yes
+1067,58,High School,HR,Mumbai,High,5.0,41500.0,Yes
+1068,56,High School,Engineering,Delhi,Medium,15.3,58200.0,No
+1069,33,Bachelor,Engineering,Mumbai,Low,6.7,46900.0,Yes
+1070,38,Bachelor,Sales,Pune,Medium,10.5,56100.0,No
+1071,31,High School,HR,Bangalore,High,5.6,41000.0,No
+1072,27,High School,Sales,Pune,Medium,2.0,29400.0,Yes
+1073,54,Bachelor,Engineering,Mumbai,Medium,22.6,79500.0,No
+1074,47,Bachelor,Marketing,Mumbai,Low,11.4,49800.0,Yes
+1075,24,Bachelor,HR,Delhi,Low,1.1,37300.0,Yes
+1076,29,Master,,Bangalore,Medium,0.4,34600.0,Yes
+1077,43,Bachelor,Engineering,Bangalore,Medium,8.8,45300.0,No
+1078,56,Bachelor,Support,Pune,Medium,3.9,,No
+1079,59,Bachelor,Sales,Mumbai,High,,56300.0,No
+1080,30,High School,Marketing,Mumbai,High,2.2,27000.0,Yes
+1081,45,Bachelor,Engineering,Mumbai,Medium,11.0,56500.0,No
+1082,23,Bachelor,HR,Mumbai,Medium,0.1,29400.0,Yes
+1083,28,Bachelor,Engineering,Bangalore,High,3.5,39900.0,No
+1084,29,High School,Sales,Pune,Low,2.4,28500.0,Yes
+1085,38,Bachelor,HR,Mumbai,High,3.4,35700.0,No
+1086,35,Bachelor,,Delhi,High,10.0,58000.0,No
+1087,49,Master,Support,Pune,High,14.7,60200.0,No
+1088,39,PhD,Marketing,Mumbai,Low,5.1,65800.0,No
+1089,34,Bachelor,Engineering,Bangalore,Medium,1.7,54000.0,No
+1090,56,Master,Engineering,Bangalore,High,14.2,,No
+1091,45,Bachelor,Engineering,Mumbai,Medium,,61100.0,No
+1092,48,Bachelor,Support,Bangalore,High,11.3,45600.0,No
+1093,50,Master,Sales,Pune,Low,7.9,57800.0,Yes
+1094,34,Master,Engineering,Delhi,Medium,,36000.0,Yes
+1095,55,PhD,Engineering,Delhi,Medium,7.2,69500.0,No
+1096,22,Master,Marketing,Delhi,High,0.0,40700.0,Yes
+1097,33,Master,Marketing,Pune,Medium,1.9,35800.0,Yes
+1098,28,High School,Engineering,Mumbai,Medium,4.7,,Yes
+1099,22,High School,Sales,Bangalore,Medium,0.0,16000.0,Yes
+1100,59,Bachelor,HR,Pune,Low,,56300.0,No
+1101,25,Bachelor,Engineering,Pune,Medium,0.6,40900.0,Yes
+1102,39,Master,Sales,Bangalore,Medium,6.8,53400.0,No
+1103,53,Bachelor,HR,Delhi,High,23.7,70000.0,No
+1104,48,Bachelor,Engineering,Bangalore,Medium,3.6,35900.0,Yes
+1105,54,Master,Engineering,Pune,Medium,7.4,57600.0,No
+1106,24,High School,Engineering,Delhi,Medium,0.2,15000.0,Yes
+1107,40,Master,Engineering,Mumbai,Medium,10.7,66300.0,No
+1108,23,High School,Sales,Mumbai,High,0.8,29400.0,Yes
+1109,29,Bachelor,Engineering,Mumbai,Medium,3.3,25400.0,Yes
+1110,54,Master,Support,Mumbai,Medium,8.7,66300.0,No
+1111,24,Master,,Pune,Low,,36100.0,Yes
+1112,44,Bachelor,,Mumbai,Low,10.8,52500.0,No
+1113,22,Bachelor,Engineering,Bangalore,Medium,0.0,41600.0,Yes
+1114,33,Master,Support,Pune,Medium,3.6,39800.0,No
+1115,57,Bachelor,Support,Pune,Medium,5.6,33100.0,Yes
+1116,34,High School,Marketing,Bangalore,Low,1.2,20600.0,Yes
+1117,33,Bachelor,Support,Bangalore,Medium,2.8,32700.0,Yes
+1118,25,High School,Marketing,Bangalore,High,1.1,26400.0,Yes
+1119,51,Master,Marketing,Bangalore,Low,18.1,72600.0,No
+1120,28,High School,Engineering,Delhi,Medium,2.4,,Yes
+1121,40,PhD,Sales,Pune,Medium,4.5,57400.0,No
+1122,22,Bachelor,Marketing,Bangalore,Low,0.0,33100.0,No
+1123,22,Bachelor,HR,Mumbai,Low,0.0,29000.0,Yes
+1124,53,Bachelor,Support,Bangalore,Medium,,64300.0,No
+1125,22,Bachelor,Engineering,Pune,Medium,,34200.0,Yes
+1126,39,Bachelor,Support,Pune,High,9.4,,Yes
+1127,38,High School,Sales,Pune,Medium,3.7,43100.0,Yes
+1128,26,Bachelor,Support,Pune,High,3.1,32000.0,Yes
+1129,46,High School,Support,Bangalore,Medium,4.1,37100.0,Yes
+1130,50,Bachelor,Sales,Bangalore,Medium,4.8,38300.0,Yes
+1131,59,Master,Engineering,Delhi,High,19.9,81300.0,No
+1132,29,Bachelor,Support,Mumbai,Medium,3.4,43600.0,Yes
+1133,57,Bachelor,,Pune,High,7.8,53600.0,No
+1134,24,Master,Marketing,Mumbai,Medium,1.2,54100.0,Yes
+1135,27,Master,Sales,Delhi,Low,0.6,39200.0,Yes
+1136,44,Bachelor,Sales,Mumbai,Medium,,67800.0,Yes
+1137,54,Bachelor,Sales,Pune,Low,24.3,80500.0,No
+1138,56,Master,Support,Mumbai,Low,24.5,82500.0,No
+1139,50,Master,Support,Bangalore,Medium,14.1,60400.0,Yes
+1140,23,Bachelor,Engineering,Bangalore,Medium,0.6,49800.0,Yes
+1141,37,Bachelor,Marketing,Mumbai,Medium,,59200.0,No
+1142,52,Bachelor,Support,Bangalore,High,6.7,46300.0,Yes
+1143,42,Master,Engineering,Mumbai,Medium,13.9,,No
+1144,29,Master,Support,Delhi,Medium,3.6,58000.0,Yes
+1145,47,Master,Engineering,Mumbai,Medium,12.4,66300.0,No
+1146,25,Master,Engineering,Pune,Medium,2.3,45000.0,Yes
+1147,48,Bachelor,Sales,Delhi,Low,12.2,56200.0,Yes
+1148,22,High School,Sales,Pune,Medium,0.0,30600.0,Yes
+1149,35,Master,HR,Mumbai,Low,4.8,52200.0,Yes
+1150,33,Master,Sales,Delhi,High,,45100.0,No
+1151,57,Bachelor,,Bangalore,Medium,24.6,83400.0,No
+1152,49,Master,Sales,Bangalore,Medium,18.4,66000.0,No
+1153,46,Bachelor,Marketing,Pune,Low,8.4,45000.0,No
+1154,40,Bachelor,Sales,Mumbai,Medium,7.5,55600.0,Yes
+1155,32,Bachelor,Sales,Mumbai,Medium,0.9,37500.0,Yes
+1156,54,Bachelor,Engineering,Mumbai,Medium,16.9,66300.0,No
+1157,57,Master,HR,Mumbai,Medium,22.8,85200.0,No
+1158,30,PhD,Support,Mumbai,Medium,1.6,61700.0,No
+1159,31,Master,Marketing,Delhi,Medium,4.7,51600.0,Yes
+1160,33,Bachelor,Marketing,Mumbai,Medium,1.7,25600.0,Yes
+1161,40,Bachelor,Marketing,Delhi,Medium,12.2,57900.0,No
+1162,31,Master,Engineering,Mumbai,Medium,5.4,,Yes
+1163,37,Bachelor,Engineering,Mumbai,Medium,11.3,42200.0,No
+1164,59,Master,Sales,Pune,Medium,9.7,70600.0,No
+1165,35,High School,,Pune,Medium,,36000.0,No
+1166,57,Bachelor,Engineering,Pune,Low,16.7,61700.0,No
+1167,41,Bachelor,Marketing,Mumbai,Medium,1.8,37200.0,Yes
+1168,34,Master,Sales,Delhi,Low,8.0,58400.0,Yes
+1169,57,Master,Engineering,Bangalore,Low,7.1,62400.0,Yes
+1170,38,Bachelor,Sales,Mumbai,Medium,2.4,34000.0,Yes
+1171,51,Bachelor,Engineering,Mumbai,High,4.7,37500.0,No
+1172,33,Bachelor,Marketing,Delhi,High,6.4,42100.0,Yes
+1173,59,Bachelor,Engineering,Pune,Medium,3.2,41000.0,Yes
+1174,50,Master,Marketing,Mumbai,Medium,10.3,63600.0,No
+1175,55,Bachelor,,Bangalore,High,6.1,43000.0,No
+1176,23,PhD,Engineering,Pune,Medium,0.6,58200.0,No
+1177,26,Bachelor,Engineering,Bangalore,High,0.4,28900.0,No
+1178,24,Bachelor,Engineering,Delhi,High,0.4,34700.0,Yes
+1179,42,Bachelor,Sales,Mumbai,Medium,12.6,52900.0,No
+1180,37,Bachelor,Marketing,Mumbai,High,6.6,40100.0,No
+1181,59,Bachelor,Support,Mumbai,Low,5.0,51000.0,Yes
+1182,31,Bachelor,,Delhi,Medium,7.1,45200.0,Yes
+1183,28,Bachelor,Sales,Bangalore,Medium,2.0,31900.0,Yes
+1184,54,Bachelor,Engineering,Mumbai,Low,,55700.0,Yes
+1185,33,Bachelor,Engineering,Mumbai,Medium,6.7,40300.0,Yes
+1186,50,Master,,Mumbai,Medium,11.7,68100.0,No
+1187,33,Bachelor,Sales,Mumbai,High,7.4,53000.0,No
+1188,42,Bachelor,Marketing,Mumbai,Medium,9.0,56900.0,No
+1189,25,Bachelor,Engineering,Bangalore,Medium,0.7,29200.0,Yes
+1190,47,Bachelor,Support,Bangalore,Low,11.3,53900.0,Yes
+1191,56,PhD,Sales,Bangalore,Medium,23.1,105300.0,No
+1192,48,Bachelor,Engineering,Delhi,Medium,6.8,45400.0,Yes
+1193,55,Master,Engineering,Bangalore,High,17.4,82500.0,No
+1194,51,Bachelor,Support,Delhi,Medium,14.1,69200.0,No
+1195,43,PhD,Marketing,Mumbai,High,12.0,65600.0,No
+1196,57,Bachelor,Sales,Delhi,Low,11.2,,No
+1197,40,PhD,Engineering,Mumbai,High,4.0,64300.0,No
+1198,27,Master,Marketing,Pune,High,2.7,53700.0,No
+1199,43,Bachelor,Engineering,Bangalore,Low,14.4,70700.0,No
+1200,45,Master,Engineering,Mumbai,High,9.3,63000.0,No
+1201,28,Master,Support,Mumbai,Low,0.9,45600.0,Yes
+1202,27,Bachelor,Support,Bangalore,High,3.3,44100.0,Yes
+1203,47,Bachelor,Engineering,Pune,Medium,11.2,52500.0,No
+1204,38,Bachelor,Engineering,Mumbai,Medium,9.0,53700.0,Yes
+1205,40,High School,Support,Pune,High,2.3,17300.0,Yes
+1206,51,Master,Sales,Mumbai,Low,18.5,87400.0,No
+1207,48,Bachelor,Support,Bangalore,Medium,8.6,46700.0,Yes
+1208,55,Master,Support,Pune,High,,89400.0,No
+1209,28,Bachelor,Marketing,Bangalore,Medium,1.4,38900.0,Yes
+1210,50,Master,Marketing,Pune,Low,1.5,46800.0,Yes
+1211,42,PhD,Marketing,Bangalore,Low,5.8,63600.0,Yes
+1212,23,Master,Engineering,Bangalore,Low,0.6,44900.0,Yes
+1213,24,PhD,HR,Delhi,Low,1.2,44600.0,Yes
+1214,35,Bachelor,Sales,Bangalore,Medium,8.9,47100.0,Yes
+1215,46,Bachelor,HR,Mumbai,High,5.0,50800.0,No
+1216,28,Bachelor,Marketing,Mumbai,Medium,3.0,33600.0,No
+1217,42,Bachelor,Engineering,Delhi,Low,2.1,31800.0,Yes
+1218,59,High School,Marketing,Mumbai,Medium,8.1,53000.0,No
+1219,27,Bachelor,Engineering,Pune,Medium,0.4,42600.0,Yes
+1220,27,High School,Support,Delhi,Medium,2.6,39700.0,Yes
+1221,58,PhD,Marketing,Bangalore,Medium,26.0,99200.0,No
+1222,31,Bachelor,Sales,Bangalore,Medium,4.5,44200.0,Yes
+1223,55,Bachelor,Marketing,Mumbai,Medium,16.6,69000.0,No
+1224,35,Bachelor,Engineering,Bangalore,Medium,9.5,55000.0,No
+1225,50,Master,Sales,Pune,Low,8.3,57800.0,No
+1226,24,Master,Sales,Delhi,High,0.9,36100.0,Yes
+1227,46,Bachelor,Engineering,Pune,High,15.8,58400.0,No
+1228,55,Bachelor,Engineering,Bangalore,Medium,6.5,36900.0,No
+1229,34,High School,Engineering,Mumbai,Medium,6.9,47500.0,No
+1230,46,Bachelor,Sales,Mumbai,High,2.6,36600.0,No
+1231,30,Bachelor,Marketing,Bangalore,Low,2.6,37900.0,Yes
+1232,28,Bachelor,Engineering,Delhi,Medium,1.1,38100.0,Yes
+1233,22,Bachelor,Support,Delhi,Medium,0.0,34500.0,Yes
+1234,40,Bachelor,Sales,Mumbai,Medium,3.7,44200.0,Yes
+1235,41,Bachelor,Marketing,Mumbai,Low,1.8,33800.0,Yes
+1236,24,Bachelor,Engineering,Delhi,High,0.8,26400.0,Yes
+1237,30,Master,Support,Delhi,Low,2.7,,Yes
+1238,45,High School,HR,Delhi,Low,13.8,45800.0,No
+1239,35,High School,Marketing,Delhi,Medium,0.8,23800.0,Yes
+1240,30,High School,Sales,Delhi,Medium,4.2,28000.0,Yes
+1241,22,Master,Marketing,Mumbai,Low,0.0,39900.0,Yes
+1242,23,Bachelor,,Pune,Medium,0.4,35100.0,Yes
+1243,46,Master,Marketing,Pune,High,1.6,50700.0,Yes
+1244,26,PhD,Support,Delhi,Medium,2.9,51000.0,Yes
+1245,54,Bachelor,Sales,Delhi,Medium,13.3,60000.0,No
+1246,43,Master,Sales,Delhi,Low,8.6,54600.0,Yes
+1247,31,Bachelor,Marketing,Delhi,Medium,0.9,43200.0,Yes
+1248,46,Bachelor,Support,Bangalore,Medium,15.4,54400.0,No
+1249,28,Master,Support,Bangalore,Medium,1.5,46500.0,Yes
+1250,34,Master,Engineering,Mumbai,Medium,4.8,56200.0,No
+1251,40,Bachelor,Support,Delhi,Medium,10.6,45000.0,Yes
+1252,46,Bachelor,Sales,Pune,Medium,15.4,62600.0,No
+1253,27,High School,Sales,Mumbai,High,1.7,29200.0,Yes
+1254,35,Bachelor,HR,Pune,High,1.2,31500.0,No
+1255,25,PhD,Engineering,Bangalore,Medium,2.4,55200.0,Yes
+1256,26,Master,Support,Bangalore,Low,1.0,,Yes
+1257,30,Bachelor,Sales,Mumbai,Medium,0.7,36900.0,Yes
+1258,33,Master,Engineering,Mumbai,Medium,5.7,50900.0,Yes
+1259,56,Master,Support,Delhi,Medium,24.0,85100.0,No
+1260,37,Bachelor,Engineering,Bangalore,High,1.7,39900.0,No
+1261,26,PhD,Engineering,Mumbai,Medium,0.3,60400.0,Yes
+1262,56,Bachelor,HR,Mumbai,Low,19.0,73200.0,No
+1263,43,Bachelor,Support,Delhi,Medium,10.1,56800.0,Yes
+1264,26,Bachelor,Sales,Delhi,High,,,Yes
+1265,25,Bachelor,Marketing,Bangalore,Medium,0.7,26000.0,Yes
+1266,25,Master,Engineering,Mumbai,Medium,,37800.0,Yes
+1267,56,Master,Engineering,Pune,Medium,2.2,33300.0,Yes
+1268,43,High School,Engineering,Bangalore,Low,4.8,38800.0,Yes
+1269,47,Bachelor,Engineering,Pune,Medium,8.0,34600.0,No
+1270,58,Master,HR,Pune,Low,,83700.0,No
+1271,37,Master,Engineering,Mumbai,Medium,4.3,55400.0,Yes
+1272,56,PhD,Engineering,Bangalore,Medium,3.1,49200.0,Yes
+1273,37,Bachelor,HR,Pune,Medium,9.1,46500.0,No
+1274,48,Master,Support,Pune,Low,14.7,68000.0,No
+1275,53,High School,HR,Delhi,Low,4.5,37600.0,No
+1276,24,Master,Engineering,Bangalore,Medium,1.2,36000.0,Yes
+1277,49,Bachelor,,Bangalore,Medium,14.0,,No
+1278,52,Master,Sales,Pune,Low,9.8,64900.0,No
+1279,58,Bachelor,Sales,Delhi,Low,17.4,66200.0,No
+1280,47,Bachelor,Support,Pune,High,10.7,54300.0,No
+1281,40,Master,Engineering,Bangalore,Medium,11.6,71500.0,No
+1282,27,Master,Sales,Bangalore,Medium,,51200.0,Yes
+1283,51,Bachelor,Engineering,Delhi,Low,8.9,49900.0,Yes
+1284,39,PhD,Engineering,Bangalore,Medium,2.0,53600.0,No
+1285,52,High School,Engineering,Delhi,High,9.7,46400.0,No
+1286,23,High School,Support,Delhi,Low,0.5,24200.0,Yes
+1287,35,Bachelor,Engineering,Mumbai,Medium,3.2,43700.0,Yes
+1288,52,PhD,Sales,Delhi,Medium,5.0,61600.0,Yes
+1289,45,Master,Sales,Mumbai,Medium,4.8,58500.0,No
+1290,49,Bachelor,Support,Delhi,Medium,18.5,62600.0,No
+1291,44,High School,Engineering,Mumbai,Medium,12.9,48700.0,No
+1292,52,Bachelor,Engineering,Pune,Medium,,43900.0,No
+1293,53,Bachelor,Marketing,Delhi,Medium,8.5,51800.0,Yes
+1294,50,Bachelor,Support,Delhi,Low,7.1,53600.0,Yes
+1295,47,Bachelor,Engineering,Delhi,Low,3.4,42500.0,Yes
+1296,32,Bachelor,Support,Mumbai,Low,6.8,51700.0,Yes
+1297,24,Master,Engineering,Delhi,Low,0.5,55700.0,Yes
+1298,52,Bachelor,Engineering,Delhi,Medium,14.2,64700.0,No
+1299,35,High School,HR,Delhi,Medium,4.4,26600.0,Yes
+1300,31,Bachelor,Sales,Pune,High,,27100.0,Yes
+1301,22,PhD,Engineering,Mumbai,High,0.0,56100.0,No
+1302,27,Bachelor,Sales,Delhi,Low,2.9,,Yes
+1303,23,Bachelor,Engineering,Mumbai,High,0.5,36700.0,Yes
+1304,36,Master,Support,Bangalore,High,5.9,52600.0,Yes
+1305,33,Bachelor,Marketing,Pune,Medium,2.0,45500.0,Yes
+1306,40,Master,,Mumbai,Low,5.5,60100.0,Yes
+1307,43,High School,Engineering,Pune,Medium,9.0,34400.0,No
+1308,32,Master,Marketing,Mumbai,Medium,,48400.0,Yes
+1309,42,Bachelor,Support,Bangalore,Medium,,49500.0,Yes
+1310,45,Bachelor,HR,Bangalore,Medium,,,No
+1311,47,Master,Marketing,Bangalore,Medium,4.6,55200.0,Yes
+1312,44,PhD,Sales,Delhi,Low,16.5,80900.0,No
+1313,23,PhD,Marketing,Bangalore,Medium,0.4,55400.0,Yes
+1314,31,Master,Support,Pune,Medium,7.0,70500.0,No
+1315,52,Master,Engineering,Pune,Low,23.3,92900.0,No
+1316,45,PhD,Sales,Mumbai,Medium,2.3,62800.0,No
+1317,33,Bachelor,Sales,Pune,High,6.2,,Yes
+1318,35,High School,HR,Bangalore,Medium,3.0,23300.0,Yes
+1319,57,Master,HR,Delhi,Low,18.0,82900.0,No
+1320,49,Bachelor,Sales,Delhi,Medium,19.4,67100.0,No
+1321,36,Bachelor,Engineering,Delhi,Medium,5.5,44200.0,Yes
+1322,33,Bachelor,Support,Delhi,Medium,,42400.0,Yes
+1323,26,High School,Sales,Delhi,Medium,2.2,,Yes
+1324,52,High School,Sales,Pune,Low,,49700.0,Yes
+1325,45,Bachelor,Sales,Delhi,Medium,8.5,47400.0,No
+1326,37,Bachelor,Engineering,Mumbai,Medium,,39500.0,No
+1327,48,Master,Engineering,Pune,High,10.7,63500.0,No
+1328,43,PhD,Support,Delhi,Low,13.1,77300.0,No
+1329,42,Master,Sales,Mumbai,Medium,3.2,41500.0,Yes
+1330,47,PhD,Sales,Mumbai,Medium,11.6,62200.0,No
+1331,51,Bachelor,Support,Bangalore,Medium,12.4,52800.0,No
+1332,41,Master,Sales,Mumbai,Medium,6.4,53200.0,Yes
+1333,37,Bachelor,Engineering,Mumbai,Medium,10.2,47600.0,Yes
+1334,31,High School,Engineering,Bangalore,Medium,2.8,24000.0,Yes
+1335,33,High School,Sales,Mumbai,Low,7.1,32100.0,Yes
+1336,59,Master,Engineering,Pune,Medium,3.8,47400.0,Yes
+1337,29,Bachelor,HR,Bangalore,Medium,2.7,38100.0,No
+1338,25,Master,HR,Pune,Low,0.4,33800.0,Yes
+1339,45,Bachelor,HR,Bangalore,Medium,,59000.0,No
+1340,34,High School,Marketing,Bangalore,Medium,6.6,38900.0,Yes
+1341,25,Bachelor,HR,Mumbai,Medium,0.6,34200.0,Yes
+1342,42,Bachelor,Sales,Mumbai,Low,6.6,37600.0,Yes
+1343,50,High School,Marketing,Bangalore,Medium,4.1,30100.0,Yes
+1344,23,Bachelor,HR,Pune,High,0.7,35000.0,Yes
+1345,40,Bachelor,Sales,Pune,Medium,13.0,61900.0,No
+1346,27,Bachelor,,Bangalore,Low,3.6,30600.0,Yes
+1347,43,Master,Sales,Mumbai,Low,10.6,66000.0,Yes
+1348,52,Bachelor,Support,Bangalore,High,7.5,,No
+1349,52,Bachelor,Engineering,Delhi,Medium,11.8,56300.0,No
+1350,51,Bachelor,Sales,Delhi,Low,15.9,66500.0,No
+1351,33,PhD,Marketing,Mumbai,Low,4.1,54000.0,Yes
+1352,46,High School,Marketing,Delhi,High,2.2,23900.0,Yes
+1353,46,High School,Support,Bangalore,Medium,,43400.0,Yes
+1354,56,Bachelor,Marketing,Pune,Medium,3.9,45200.0,No
+1355,48,Bachelor,Engineering,Mumbai,Low,5.9,41200.0,Yes
+1356,50,Bachelor,Engineering,Mumbai,High,,58800.0,No
+1357,25,High School,HR,Mumbai,Medium,1.5,23300.0,Yes
+1358,33,Bachelor,HR,Pune,Medium,7.1,48900.0,No
+1359,36,Bachelor,Support,Bangalore,Medium,7.8,54800.0,No
+1360,46,Bachelor,Engineering,Mumbai,High,13.0,54100.0,No
+1361,55,Bachelor,Marketing,Pune,Medium,7.8,45900.0,No
+1362,34,Bachelor,Sales,Pune,Medium,7.0,45300.0,No
+1363,40,Bachelor,Sales,Pune,Medium,2.6,37600.0,Yes
+1364,50,High School,Support,Delhi,Medium,1.8,,Yes
+1365,29,Bachelor,Engineering,Delhi,Medium,2.1,34900.0,Yes
+1366,36,Bachelor,Engineering,Mumbai,Medium,2.3,39200.0,Yes
+1367,29,Bachelor,Support,Bangalore,Low,4.0,41600.0,Yes
+1368,27,Master,Marketing,Delhi,High,1.3,45200.0,No
+1369,48,Master,Engineering,Pune,Low,2.0,40300.0,No
+1370,55,Bachelor,Marketing,Bangalore,High,20.8,67900.0,No
+1371,27,High School,Support,Delhi,High,3.8,27300.0,Yes
+1372,48,High School,Support,Mumbai,Medium,15.2,58400.0,No
+1373,48,Bachelor,Sales,Bangalore,Low,19.9,78200.0,No
+1374,50,Bachelor,Sales,Delhi,Medium,17.8,67800.0,Yes
+1375,48,Master,Engineering,Pune,Low,19.4,87200.0,No
+1376,43,High School,Sales,Mumbai,Medium,11.6,43900.0,No
+1377,26,Bachelor,Marketing,Mumbai,Medium,2.6,36700.0,Yes
+1378,51,Master,Support,Mumbai,High,18.7,68700.0,No
+1379,29,Bachelor,Sales,Mumbai,Medium,1.0,36900.0,Yes
+1380,39,Bachelor,Sales,Pune,Medium,4.9,39900.0,No
+1381,58,Master,Engineering,Bangalore,Medium,,76600.0,No
+1382,43,High School,Marketing,Delhi,High,6.1,,No
+1383,33,Bachelor,Marketing,Mumbai,Medium,,46400.0,No
+1384,24,Bachelor,Engineering,Pune,Low,0.2,27400.0,Yes
+1385,31,Bachelor,HR,Pune,Low,1.3,35800.0,Yes
+1386,43,PhD,Support,Mumbai,Medium,6.2,62500.0,No
+1387,54,PhD,Support,Pune,High,9.8,69600.0,No
+1388,52,Bachelor,Sales,Delhi,High,20.2,74200.0,No
+1389,30,Master,Marketing,Bangalore,Medium,0.5,42400.0,Yes
+1390,48,Master,Marketing,Pune,High,17.4,72500.0,No
+1391,46,High School,Support,Delhi,Medium,18.7,68800.0,No
+1392,52,Bachelor,Engineering,Delhi,Medium,2.6,44900.0,Yes
+1393,40,Bachelor,Sales,Mumbai,High,13.8,58100.0,No
+1394,40,Bachelor,Engineering,Delhi,Medium,9.8,45900.0,Yes
+1395,37,Bachelor,Engineering,Pune,Low,,35100.0,Yes
+1396,55,High School,Engineering,Mumbai,Medium,22.2,,No
+1397,41,Master,Support,Mumbai,Medium,2.6,52500.0,Yes
+1398,26,Master,Marketing,Bangalore,High,1.4,59700.0,No
+1399,41,Master,Marketing,Mumbai,High,4.4,49300.0,No
+1400,55,Bachelor,Marketing,Bangalore,Medium,11.2,54900.0,No
+1401,53,Bachelor,Sales,Pune,High,4.9,40600.0,No
+1402,36,Bachelor,Sales,Mumbai,Medium,4.7,,Yes
+1403,55,Bachelor,Engineering,Bangalore,High,15.7,59900.0,No
+1404,25,Master,Support,Delhi,High,1.2,38700.0,Yes
+1405,50,Master,HR,Pune,Low,12.4,71300.0,No
+1406,45,PhD,Marketing,Bangalore,Medium,16.6,,No
+1407,22,Bachelor,HR,Delhi,Medium,0.0,41600.0,Yes
+1408,39,Master,Marketing,Pune,Low,2.3,44100.0,Yes
+1409,36,High School,Support,Delhi,High,8.4,41600.0,No
+1410,38,Bachelor,Marketing,Delhi,Medium,10.4,56600.0,No
+1411,31,High School,Support,Mumbai,High,6.6,25700.0,Yes
+1412,54,Bachelor,Support,Delhi,Medium,11.0,45900.0,Yes
+1413,53,Bachelor,Marketing,Bangalore,Low,23.0,79800.0,No
+1414,27,Bachelor,Support,Delhi,Medium,2.3,38700.0,Yes
+1415,51,Bachelor,Sales,Bangalore,High,11.6,44000.0,No
+1416,45,Master,Sales,Bangalore,Medium,9.9,,No
+1417,29,Bachelor,,Bangalore,Medium,2.5,32300.0,Yes
+1418,37,Bachelor,Sales,Pune,Low,8.5,46500.0,Yes
+1419,32,High School,Engineering,Delhi,Medium,4.5,42300.0,Yes
+1420,42,Bachelor,Sales,Bangalore,High,14.2,56200.0,No
+1421,26,Master,HR,Delhi,Low,1.6,57900.0,Yes
+1422,40,PhD,Sales,Mumbai,High,1.6,53400.0,Yes
+1423,26,Bachelor,Marketing,Mumbai,Medium,0.7,31000.0,Yes
+1424,27,Master,Engineering,Mumbai,Medium,1.8,55600.0,No
+1425,54,Master,Marketing,Bangalore,High,12.9,71900.0,No
+1426,41,Bachelor,Support,Mumbai,High,12.5,,No
+1427,32,Bachelor,Marketing,Pune,High,4.9,54400.0,No
+1428,54,Master,Engineering,Bangalore,Medium,5.7,59700.0,Yes
+1429,34,Bachelor,HR,Mumbai,Medium,3.3,47300.0,No
+1430,28,PhD,Support,Mumbai,Medium,2.7,46800.0,Yes
+1431,56,Bachelor,Marketing,Mumbai,High,21.9,68700.0,No
+1432,22,Master,,Mumbai,Medium,0.0,45800.0,No
+1433,57,Master,Sales,Delhi,Medium,,77800.0,No
+1434,24,Bachelor,Support,Pune,Medium,0.5,39300.0,Yes
+1435,52,Master,HR,Pune,Low,14.3,66100.0,No
+1436,39,Bachelor,Sales,Pune,High,4.0,48000.0,No
+1437,26,High School,HR,Mumbai,Medium,0.4,37900.0,Yes
+1438,59,High School,HR,Bangalore,Medium,22.9,,No
+1439,38,Bachelor,Engineering,Mumbai,Medium,8.6,54700.0,No
+1440,23,Bachelor,Support,Mumbai,High,0.8,38700.0,Yes
+1441,49,Bachelor,Sales,Delhi,Medium,16.5,69500.0,No
+1442,59,Master,Sales,Pune,Medium,8.9,60600.0,No
+1443,27,Bachelor,Engineering,Delhi,Medium,0.4,32000.0,Yes
+1444,42,Master,Engineering,Pune,Medium,7.5,57900.0,No
+1445,57,High School,Support,Delhi,Medium,10.7,45200.0,No
+1446,26,Bachelor,Marketing,Pune,High,1.7,28300.0,Yes
+1447,51,Bachelor,Sales,Pune,Low,9.6,53000.0,No
+1448,37,Bachelor,Engineering,Mumbai,Medium,1.3,36800.0,Yes
+1449,24,Bachelor,Sales,Mumbai,High,0.2,35900.0,Yes
+1450,29,Bachelor,Marketing,Delhi,Medium,,35000.0,No
+1451,54,Master,Support,Bangalore,Medium,15.7,74400.0,No
+1452,49,Bachelor,Sales,Bangalore,Medium,4.9,46800.0,Yes
+1453,55,Bachelor,Engineering,Bangalore,Medium,,41100.0,Yes
+1454,42,Bachelor,Sales,Delhi,Medium,4.5,44300.0,Yes
+1455,27,Master,Engineering,Delhi,Low,3.0,53300.0,Yes
+1456,32,Bachelor,Marketing,Delhi,High,6.2,49800.0,No
+1457,33,Master,Support,Delhi,Medium,4.6,46100.0,Yes
+1458,31,Master,Engineering,Bangalore,Medium,0.8,38600.0,Yes
+1459,25,Bachelor,Engineering,Pune,High,2.3,38500.0,No
+1460,54,Bachelor,Engineering,Pune,Medium,22.5,68500.0,No
+1461,25,Bachelor,Sales,Bangalore,High,0.8,50500.0,No
+1462,51,Master,,Mumbai,Medium,1.6,41300.0,No
+1463,49,Master,Sales,Mumbai,Medium,11.3,58800.0,Yes
+1464,38,Master,Marketing,Bangalore,Low,2.8,52000.0,Yes
+1465,45,Bachelor,,Mumbai,Medium,7.7,45200.0,Yes
+1466,37,Bachelor,Sales,Bangalore,Medium,5.2,29500.0,Yes
+1467,42,Master,HR,Bangalore,Low,5.7,52500.0,Yes
+1468,50,Bachelor,Sales,Mumbai,High,20.6,65300.0,No
+1469,39,Master,Marketing,Bangalore,Medium,5.8,50300.0,No
+1470,58,Bachelor,Engineering,Mumbai,Medium,4.8,33100.0,Yes
+1471,53,Bachelor,Marketing,Mumbai,Medium,14.9,55400.0,No
+1472,25,Bachelor,HR,Bangalore,Medium,2.1,36700.0,Yes
+1473,56,High School,HR,Bangalore,Medium,7.6,38100.0,No
+1474,28,Master,Sales,Bangalore,Medium,2.6,40900.0,Yes
+1475,29,Master,Support,Pune,Medium,2.3,42700.0,Yes
+1476,35,High School,Engineering,Bangalore,Medium,7.2,32700.0,Yes
+1477,53,Bachelor,Marketing,Delhi,Medium,8.8,50500.0,Yes
+1478,41,Master,Engineering,Bangalore,High,4.6,50200.0,No
+1479,50,Bachelor,Engineering,Delhi,High,21.6,65200.0,No
+1480,24,Bachelor,Marketing,Mumbai,Medium,1.3,39900.0,Yes
+1481,50,Master,Engineering,Bangalore,High,16.2,67800.0,No
+1482,24,Bachelor,Marketing,Bangalore,High,1.1,38000.0,No
+1483,31,High School,Engineering,Bangalore,Medium,6.8,31500.0,Yes
+1484,30,Master,Marketing,Delhi,Low,0.7,,Yes
+1485,53,Master,Marketing,Mumbai,Medium,11.8,63200.0,No
+1486,36,Bachelor,Support,Bangalore,Medium,7.2,47000.0,Yes
+1487,51,Bachelor,Engineering,Pune,Medium,4.3,44400.0,Yes
+1488,50,Bachelor,Engineering,Mumbai,Medium,22.3,76400.0,No
+1489,48,Bachelor,Support,Mumbai,High,14.7,61100.0,No
+1490,45,High School,Engineering,Mumbai,Medium,14.2,51200.0,No
+1491,54,High School,Engineering,Bangalore,High,24.8,61800.0,No
+1492,23,High School,Marketing,Mumbai,Medium,0.5,25100.0,Yes
+1493,47,Bachelor,,Bangalore,Medium,18.4,53800.0,No
+1494,23,Bachelor,Support,Mumbai,Medium,0.3,20900.0,Yes
+1495,45,Bachelor,,Delhi,Medium,17.0,62400.0,No
+1496,39,Bachelor,HR,Mumbai,Medium,7.3,45500.0,No
+1497,58,Bachelor,Engineering,Delhi,Medium,22.7,83400.0,No
+1498,55,Master,Support,Mumbai,High,8.4,61700.0,No
+1499,24,High School,Support,Bangalore,High,0.8,32700.0,Yes
+1500,56,Bachelor,Marketing,Mumbai,Medium,15.9,60500.0,No
